@@ -1,4 +1,8 @@
-# Blog buat62
+# buat62 blog
 
-Artikel untuk https://buat62.com/blog. Satu berkas Markdown per artikel di folder artikel/.
-Repositori ini terbuka untuk umum: jangan simpan kata sandi, kunci, atau data pelanggan di sini.
+Articles for https://buat62.com/blog. The website copies them from here by itself.
+
+- `artikel/` holds one Markdown file per article: `artikel/<slug>.md`. Only these files are read.
+- `contoh/` holds an example of the format. It is never published.
+
+This repository is **public**: articles only. No passwords, keys, customer data, phone numbers or email addresses.
