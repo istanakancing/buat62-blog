@@ -1,6 +1,6 @@
 # buat62 blog
 
-Articles for https://buat62.com/blog. The website copies them from here by itself.
+Articles for https://www.buat62.com/blog. The website copies them from here by itself.
 
 - `artikel/` holds one Markdown file per article: `artikel/<slug>.md`. Only these files are published.
 - `gambar/` holds the pictures used in the articles (SVG drawings, or png, jpg, webp photos).

@@ -49,7 +49,7 @@ Ambil setiap ukuran dua kali. Kalau hasilnya berbeda lebih dari satu sentimeter,
 
 Tulis nama ukuran lengkap dengan satuannya, misalnya "lingkar dada 92 cm". Sebutkan juga tinggi badan, tinggi hak sepatu yang akan dipakai, dan kapan bajunya dibutuhkan. Kalau punya baju yang sudah pas di badan, tawarkan untuk dijadikan contoh. Banyak penjahit lebih mudah bekerja dari baju contoh daripada dari angka saja.
 
-Tanyakan pula apakah ada jadwal mencoba baju sebelum selesai. Untuk [kebaya](https://buat62.com/cari?keahlian=kebaya) dan baju pesta, satu kali mencoba bisa menghemat banyak perbaikan di akhir.
+Tanyakan pula apakah ada jadwal mencoba baju sebelum selesai. Untuk [kebaya](https://www.buat62.com/cari?keahlian=kebaya) dan baju pesta, satu kali mencoba bisa menghemat banyak perbaikan di akhir.
 
 ## Pertanyaan yang sering muncul
 

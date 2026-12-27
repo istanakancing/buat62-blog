@@ -62,4 +62,4 @@ Perhatikan tepi bawah jeans Anda. Apakah ada bagian yang pudar atau sedikit berj
 
 [Panduan menjahit kelim jeans dari Sewing.org](https://www.sewing.org/files/guidelines/14_101_hemming_jeans.pdf) memperlihatkan perbedaan teknik tersebut lewat gambar.
 
-Saat menemui [penjahit yang menerima permak](https://buat62.com/cari?keahlian=permak), bawa jeans yang sudah ditandai dan sepatu yang Anda pakai saat mencobanya. Sebelum penjahit mulai menggunting, cocokkan sekali lagi letak ujung celana di depan cermin dan sepakati apakah tepi aslinya akan dipertahankan.
+Saat menemui [penjahit yang menerima permak](https://www.buat62.com/cari?keahlian=permak), bawa jeans yang sudah ditandai dan sepatu yang Anda pakai saat mencobanya. Sebelum penjahit mulai menggunting, cocokkan sekali lagi letak ujung celana di depan cermin dan sepakati apakah tepi aslinya akan dipertahankan.
