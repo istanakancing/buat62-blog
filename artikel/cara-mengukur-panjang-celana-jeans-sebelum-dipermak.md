@@ -19,6 +19,8 @@ Siapkan pita ukur lentur, kapur jahit, dan cermin yang memperlihatkan kaki Anda 
 4. Tandai batas bawah yang Anda sukai pada kedua kaki celana. Berjalanlah beberapa langkah. Cek apakah ujung belakang masih terselip di bawah tumit atau bagian depan menumpuk lebih banyak daripada yang Anda inginkan.
 5. Coba sepatu kedua tanpa mengubah lipatan. Kalau hasilnya hanya cocok dengan satu pasang sepatu saja, tentukan sepatu mana yang akan Anda jadikan patokan.
 
+![Tiga ujung jeans dilihat dari samping: menumpuk di sepatu, pas menyentuh sepatu, dan jauh di atas sepatu](../gambar/jeans-panjang-terlalu-panjang-pas-pendek.svg "Lihat dari samping: bagian depan menyentuh sepatu dan tumit tidak menginjak kain.")
+
 Untuk jeans yang sengaja Anda pakai dengan ujung tergulung, coba juga gaya itu. Kalau panjangnya sudah pas setelah digulung, Anda mungkin tidak perlu memendekkannya. Bila masih terlalu panjang, tunjukkan kepada penjahit seberapa lebar gulungan yang ingin Anda buat setelah celana dipermak.
 
 ## Ukur dari pertemuan jahitan di selangkangan
@@ -28,6 +30,8 @@ Panjang kaki bagian dalam sering disebut *inseam* pada tabel ukuran. Pada jeans 
 Lepaskan jeans dengan hati-hati agar lipatannya tidak bergeser. Bentangkan di meja, lalu singkap salah satu kaki celana supaya jahitan dalam pada kaki lainnya terlihat jelas. Ratakan kerutan dengan telapak tangan tanpa menarik kain.
 
 Letakkan angka nol pita ukur di pertemuan jahitan tadi. Ikuti jalur jahitan dalam sampai ke tepi lipatan yang sudah Anda tandai. Catat hasilnya, lalu ulangi pada kaki sebelahnya.
+
+![Jeans dibentangkan, panah mengikuti jahitan dalam dari selangkangan sampai batas lipatan](../gambar/jeans-cara-ukur-jahitan-dalam.svg "Ukur dari pertemuan jahitan di selangkangan sampai batas lipatan. Bagian ungu muda adalah kain yang dilipat.")
 
 Begini cara mencatat contoh ukuran tadi agar penjahit tahu persis apa yang Anda ukur.
 
@@ -45,12 +49,16 @@ Bisa. Pilih jeans yang panjangnya sudah pas dan bentuk kakinya mirip. Ukur jahit
 
 Hindari menyamakan panjang kedua celana hanya dengan menyejajarkan ban pinggangnya. Jarak dari ban pinggang ke selangkangan bisa berbeda. Dua celana yang sama panjang saat diukur dari pinggang belum tentu memiliki panjang jahitan dalam yang sama.
 
+![Dua jeans dengan ban pinggang dan ujung kaki sejajar, tetapi panjang jahitan dalamnya berbeda](../gambar/jeans-pinggang-sama-jahitan-dalam-beda.svg "Contoh: ban pinggang dan ujung kakinya sejajar, tetapi jahitan dalamnya 70 cm dan 62 cm.")
+
 ## Pilih kelim baru atau pertahankan kelim asli
 
 Perhatikan tepi bawah jeans Anda. Apakah ada bagian yang pudar atau sedikit berjumbai yang justru Anda sukai? Sampaikan ke penjahit sebelum kain digunting.
 
 - **Kelim baru.** Penjahit melipat dan menjahit bagian bawah celana untuk membentuk tepi baru. Jika Anda ingin warna benangnya serasi, tunjukkan jahitan lama sebagai acuan.
 - **Kelim asli.** Ada teknik memendekkan jeans sambil mempertahankan tepi lama. Jika kaki celana melebar ke bawah, tanyakan apakah lebar tepi lama masih cocok dengan lebar celana di garis yang baru.
+
+![Kelim baru dengan satu jahitan di ujung kaki, dan kelim asli dengan tepi lama yang disambung kembali](../gambar/jeans-kelim-baru-dan-kelim-asli.svg "Kelim baru memberi tepi yang bersih. Kelim asli mempertahankan tepi lama, dengan garis sambungan di atasnya.")
 
 [Panduan menjahit kelim jeans dari Sewing.org](https://www.sewing.org/files/guidelines/14_101_hemming_jeans.pdf) memperlihatkan perbedaan teknik tersebut lewat gambar.
 
