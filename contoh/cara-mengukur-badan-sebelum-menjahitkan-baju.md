@@ -28,6 +28,8 @@ Berdirilah tegak dan santai, dengan kedua lengan turun. Jangan menahan napas ata
 | Lingkar lengan atas | Di bagian lengan yang paling besar, tanpa menegangkan otot |
 | Panjang baju | Dari titik bahu dekat leher lurus ke bawah sampai batas yang Anda mau |
 
+![Badan dari depan dengan pita ukur di dada, pinggang, dan panggul](../gambar/contoh-ukur-dada-pinggang-panggul.svg "Pita ukur dilingkarkan rata di tiga tempat ini.")
+
 Untuk kebaya, tambahkan panjang punggung, yaitu dari tulang leher belakang sampai garis pinggang. Ukuran inilah yang menentukan apakah lekuk pinggang kebaya jatuh di tempat yang tepat.
 
 ## Menarik pita dengan pas

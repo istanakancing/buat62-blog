@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8350c4"/></marker></defs>
+<rect width="800" height="600" fill="#ffffff"/>
+<path d="M115 50 L315 50 L341 540 L249 540 L215 220 L181 540 L89 540z" fill="#8ea6cf" stroke="#4f6a9a" stroke-width="4" stroke-linejoin="round"/><path d="M115 80H315" stroke="#4f6a9a" stroke-width="4"/><path d="M215 80V220" stroke="#d9a441" stroke-width="3" stroke-dasharray="8 6"/><circle cx="215" cy="65" r="7" fill="#d9a441"/><path d="M119 122 Q161 120 169 82 M311 122 Q269 120 261 82" stroke="#d9a441" stroke-width="3" stroke-dasharray="8 6" fill="none"/>
+<path d="M244 492L338 492L341 540L249 540z" fill="#d9caec" stroke="#8350c4" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M186 492L92 492L89 540L181 540z" fill="#d9caec" stroke="#8350c4" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M215 220L244 492" stroke="#fff" stroke-width="14"/>
+<path d="M215 220L244 492" stroke="#8350c4" stroke-width="5" fill="none" marker-end="url(#p)" marker-start="url(#p)"/>
+<circle cx="215" cy="220" r="12" fill="#8350c4" stroke="#fff" stroke-width="4"/>
+<path d="M231 216L400 150" stroke="#36163f" stroke-width="3"/>
+<text x="410" y="130" font-size="30" font-weight="700" text-anchor="start" fill="#36163f">1. Mulai di pertemuan</text>
+<text x="410" y="166" font-size="30" font-weight="700" text-anchor="start" fill="#36163f">jahitan selangkangan</text>
+<path d="M241 350L400 325" stroke="#36163f" stroke-width="3"/>
+<text x="410" y="310" font-size="30" font-weight="700" text-anchor="start" fill="#36163f">2. Ikuti jahitan dalam</text>
+<text x="410" y="346" font-size="30" font-weight="400" text-anchor="start" fill="#8350c4">Panjang akhir: 74 cm</text>
+<path d="M340 516L400 500" stroke="#36163f" stroke-width="3"/>
+<text x="410" y="486" font-size="30" font-weight="700" text-anchor="start" fill="#36163f">3. Berhenti di lipatan</text>
+<text x="410" y="522" font-size="30" font-weight="400" text-anchor="start" fill="#8350c4">Dipendekkan: 4 cm</text>
+</svg>

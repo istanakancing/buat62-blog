@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8350c4"/></marker></defs>
+<rect width="800" height="600" fill="#ffffff"/>
+<circle cx="230" cy="82" r="46" fill="#f0d3bd" stroke="#36163f" stroke-width="4"/>
+<path d="M212 126V152Q150 160 136 190L104 380L130 386L164 250Q168 300 172 330Q146 380 148 440L156 580H222L230 470L238 580H304L312 440Q314 380 288 330Q292 300 296 250L330 386L356 380L324 190Q310 160 248 152V126z" fill="#f0d3bd" stroke="#36163f" stroke-width="4" stroke-linejoin="round"/>
+<path d="M160 232Q230 254 300 232" stroke="#ffffff" stroke-width="16" fill="none"/><path d="M160 232Q230 254 300 232" stroke="#8350c4" stroke-width="9" fill="none"/>
+<path d="M306 232H390" stroke="#36163f" stroke-width="3"/>
+<text x="402" y="228" font-size="32" font-weight="700" text-anchor="start" fill="#36163f">1. Lingkar dada</text>
+<text x="402" y="264" font-size="28" font-weight="400" text-anchor="start" fill="#36163f">Bagian yang paling penuh</text>
+<path d="M170 326Q230 348 290 326" stroke="#ffffff" stroke-width="16" fill="none"/><path d="M170 326Q230 348 290 326" stroke="#8350c4" stroke-width="9" fill="none"/>
+<path d="M296 326H390" stroke="#36163f" stroke-width="3"/>
+<text x="402" y="322" font-size="32" font-weight="700" text-anchor="start" fill="#36163f">2. Lingkar pinggang</text>
+<text x="402" y="358" font-size="28" font-weight="400" text-anchor="start" fill="#36163f">Bagian yang paling ramping</text>
+<path d="M147 424Q230 446 313 424" stroke="#ffffff" stroke-width="16" fill="none"/><path d="M147 424Q230 446 313 424" stroke="#8350c4" stroke-width="9" fill="none"/>
+<path d="M319 424H390" stroke="#36163f" stroke-width="3"/>
+<text x="402" y="420" font-size="32" font-weight="700" text-anchor="start" fill="#36163f">3. Lingkar panggul</text>
+<text x="402" y="456" font-size="28" font-weight="400" text-anchor="start" fill="#36163f">Bagian yang paling lebar</text>
+</svg>

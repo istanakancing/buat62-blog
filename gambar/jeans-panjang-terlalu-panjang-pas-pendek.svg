@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8350c4"/></marker></defs>
+<rect width="800" height="600" fill="#ffffff"/>
+<text x="134" y="82" font-size="30" font-weight="700" text-anchor="middle" fill="#36163f">Terlalu panjang</text>
+<path d="M74 260 L74 372 L128 372 L128 260z" fill="#f0c9a8"/><path d="M62 412 L62 366 Q64 352 78 352 L128 352 Q148 376 190 382 Q222 388 222 412z" fill="#36163f"/><rect x="56" y="412" width="172" height="18" rx="8" fill="#ffffff" stroke="#36163f" stroke-width="4"/>
+<path d="M50 130 L148 130 L152 300 Q180 322 160 340 Q192 362 174 392 L96 430 L34 430 Q20 396 44 372 Q26 344 48 318z" fill="#8ea6cf" stroke="#4f6a9a" stroke-width="4" stroke-linejoin="round"/><path d="M50 322 Q96 346 154 326 M48 370 Q100 396 162 362" stroke="#4f6a9a" stroke-width="4" fill="none"/><path d="M34 418 L92 418 L170 380" stroke="#d9a441" stroke-width="4" stroke-dasharray="9 6" fill="none"/>
+<path d="M22 432H246" stroke="#36163f" stroke-width="4"/>
+<text x="134" y="488" font-size="26" font-weight="400" text-anchor="middle" fill="#36163f">Kain menumpuk,</text>
+<text x="134" y="524" font-size="26" font-weight="400" text-anchor="middle" fill="#36163f">tumit menginjaknya</text>
+<rect x="272" y="24" width="256" height="552" rx="16" fill="#f6f0fb"/>
+<text x="400" y="82" font-size="30" font-weight="700" text-anchor="middle" fill="#8350c4">Pas</text>
+<path d="M340 260 L340 372 L394 372 L394 260z" fill="#f0c9a8"/><path d="M328 412 L328 366 Q330 352 344 352 L394 352 Q414 376 456 382 Q488 388 488 412z" fill="#36163f"/><rect x="322" y="412" width="172" height="18" rx="8" fill="#ffffff" stroke="#36163f" stroke-width="4"/>
+<path d="M316 130 L414 130 L416 362 L314 398z" fill="#8ea6cf" stroke="#4f6a9a" stroke-width="4" stroke-linejoin="round"/><path d="M316 386 L415 350" stroke="#d9a441" stroke-width="4" stroke-dasharray="9 6" fill="none"/>
+<path d="M288 432H512" stroke="#36163f" stroke-width="4"/>
+<text x="400" y="488" font-size="26" font-weight="400" text-anchor="middle" fill="#36163f">Depan kena sepatu,</text>
+<text x="400" y="524" font-size="26" font-weight="400" text-anchor="middle" fill="#36163f">tumit tidak menginjak</text>
+<text x="666" y="82" font-size="30" font-weight="700" text-anchor="middle" fill="#36163f">Terlalu pendek</text>
+<path d="M606 260 L606 372 L660 372 L660 260z" fill="#f0c9a8"/><path d="M594 412 L594 366 Q596 352 610 352 L660 352 Q680 376 722 382 Q754 388 754 412z" fill="#36163f"/><rect x="588" y="412" width="172" height="18" rx="8" fill="#ffffff" stroke="#36163f" stroke-width="4"/>
+<path d="M582 130 L680 130 L680 288 L582 288z" fill="#8ea6cf" stroke="#4f6a9a" stroke-width="4" stroke-linejoin="round"/><path d="M582 276 L680 276" stroke="#d9a441" stroke-width="4" stroke-dasharray="9 6" fill="none"/>
+<path d="M554 432H778" stroke="#36163f" stroke-width="4"/>
+<text x="666" y="488" font-size="26" font-weight="400" text-anchor="middle" fill="#36163f">Ujung celana jauh</text>
+<text x="666" y="524" font-size="26" font-weight="400" text-anchor="middle" fill="#36163f">di atas sepatu</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8350c4"/></marker></defs>
+<rect width="800" height="600" fill="#ffffff"/>
+<text x="400" y="50" font-size="30" font-weight="700" text-anchor="middle" fill="#36163f">Sama panjang dari pinggang,</text>
+<text x="400" y="88" font-size="30" font-weight="700" text-anchor="middle" fill="#36163f">tetapi jahitan dalamnya berbeda</text>
+<path d="M50 124H750M50 540H750" stroke="#36163f" stroke-width="3" stroke-dasharray="10 8"/>
+<path d="M120 124 L310 124 L336 540 L250 540 L215 250 L180 540 L94 540z" fill="#8ea6cf" stroke="#4f6a9a" stroke-width="4" stroke-linejoin="round"/><path d="M120 154H310" stroke="#4f6a9a" stroke-width="4"/><path d="M215 154V250" stroke="#d9a441" stroke-width="3" stroke-dasharray="8 6"/><circle cx="215" cy="139" r="7" fill="#d9a441"/><path d="M124 196 Q166 194 174 156 M306 196 Q264 194 256 156" stroke="#d9a441" stroke-width="3" stroke-dasharray="8 6" fill="none"/>
+<path d="M215 250L250 540" stroke="#fff" stroke-width="14"/>
+<path d="M215 250L250 538" stroke="#8350c4" stroke-width="5" fill="none" marker-end="url(#p)" marker-start="url(#p)"/>
+<circle cx="215" cy="250" r="11" fill="#8350c4" stroke="#fff" stroke-width="4"/>
+<text x="215" y="584" font-size="28" font-weight="700" text-anchor="middle" fill="#8350c4">Jahitan dalam 70 cm</text>
+<path d="M490 124 L680 124 L706 540 L620 540 L585 310 L550 540 L464 540z" fill="#8ea6cf" stroke="#4f6a9a" stroke-width="4" stroke-linejoin="round"/><path d="M490 154H680" stroke="#4f6a9a" stroke-width="4"/><path d="M585 154V310" stroke="#d9a441" stroke-width="3" stroke-dasharray="8 6"/><circle cx="585" cy="139" r="7" fill="#d9a441"/><path d="M494 196 Q536 194 544 156 M676 196 Q634 194 626 156" stroke="#d9a441" stroke-width="3" stroke-dasharray="8 6" fill="none"/>
+<path d="M585 310L620 540" stroke="#fff" stroke-width="14"/>
+<path d="M585 310L620 538" stroke="#8350c4" stroke-width="5" fill="none" marker-end="url(#p)" marker-start="url(#p)"/>
+<circle cx="585" cy="310" r="11" fill="#8350c4" stroke="#fff" stroke-width="4"/>
+<text x="585" y="584" font-size="28" font-weight="700" text-anchor="middle" fill="#8350c4">Jahitan dalam 62 cm</text>
+</svg>

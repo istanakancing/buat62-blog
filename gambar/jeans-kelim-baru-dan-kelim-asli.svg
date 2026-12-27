@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8350c4"/></marker></defs>
+<rect width="800" height="600" fill="#ffffff"/>
+<text x="210" y="66" font-size="34" font-weight="700" text-anchor="middle" fill="#36163f">Kelim baru</text>
+<path d="M70 100H350L356 420H64z" fill="#8ea6cf" stroke="#4f6a9a" stroke-width="4" stroke-linejoin="round"/>
+<path d="M210 100V300" stroke="#4f6a9a" stroke-width="3"/>
+<path d="M65 372H355" stroke="#d9a441" stroke-width="5" stroke-dasharray="14 8"/>
+<text x="210" y="340" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">jahitan baru</text>
+<text x="210" y="490" font-size="28" font-weight="400" text-anchor="middle" fill="#36163f">Ujung lama dipotong,</text>
+<text x="210" y="528" font-size="28" font-weight="400" text-anchor="middle" fill="#36163f">kain dilipat dan dijahit</text>
+<text x="590" y="66" font-size="34" font-weight="700" text-anchor="middle" fill="#36163f">Kelim asli</text>
+<path d="M450 100H730L736 420H444z" fill="#8ea6cf" stroke="#4f6a9a" stroke-width="4" stroke-linejoin="round"/>
+<path d="M590 100V300" stroke="#4f6a9a" stroke-width="3"/>
+<path d="M445 356H735L736 420H444z" fill="#c9d6ec"/>
+<path d="M450 420l3 10M464 420l-3 17M478 420l3 15M492 420l-3 13M506 420l3 11M520 420l-3 18M534 420l3 16M548 420l-3 14M562 420l3 12M576 420l-3 10M590 420l3 17M604 420l-3 15M618 420l3 13M632 420l-3 11M646 420l3 18M660 420l-3 16M674 420l3 14M688 420l-3 12M702 420l3 10M716 420l-3 17M730 420l3 15" stroke="#a9bbdc" stroke-width="4"/>
+<path d="M445 356H735" stroke="#36163f" stroke-width="5"/>
+<path d="M445 380H735" stroke="#d9a441" stroke-width="5" stroke-dasharray="14 8"/>
+<text x="590" y="336" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">garis sambungan</text>
+<text x="590" y="410" font-size="26" font-weight="700" text-anchor="middle" fill="#36163f">tepi lama yang pudar</text>
+<text x="590" y="490" font-size="28" font-weight="400" text-anchor="middle" fill="#36163f">Ujung lama dipasang lagi,</text>
+<text x="590" y="528" font-size="28" font-weight="400" text-anchor="middle" fill="#36163f">ada sambungan di atasnya</text>
+</svg>
