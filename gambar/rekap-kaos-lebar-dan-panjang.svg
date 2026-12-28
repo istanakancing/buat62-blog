@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#321b47">
+<rect width="800" height="600" rx="28" fill="#faf8ff"/>
+<text x="400" y="53" font-size="36" font-weight="bold">Cara mengukur kaos contoh</text>
+<path d="M348 104 Q400 124 452 104 L555 136 L661 218 L601 301 L565 275 V566 H235 V275 L199 301 L139 218 L245 136 Z" fill="#d7e4fa" stroke="#34496f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M348 104 C354 167 446 167 452 104 Q400 124 348 104Z" fill="#fff" stroke="#34496f" stroke-width="4"/>
+<path d="M336 108 C344 185 456 185 464 108 M245 136 Q215 206 235 275 M555 136 Q585 206 565 275" stroke="#6179a0" fill="none" stroke-width="3"/>
+<path d="M235 550 H565 M151 209 L211 292 M649 209 L589 292" stroke="#6179a0" stroke-width="3" stroke-dasharray="9 5" fill="none"/>
+<path d="M235 275 H565" stroke="#702bb3" stroke-width="7"/>
+<path d="M235 275 l22 -13 v26Z M565 275 l-22 -13 v26Z" fill="#702bb3"/>
+<path d="M452 104 V566" stroke="#00685e" stroke-width="7"/>
+<path d="M452 104 l-13 22 h26Z M452 566 l-13 -22 h26Z" fill="#00685e"/>
+<g fill="#702bb3" font-weight="bold" font-size="33"><text x="333" y="222">Lebar</text><text x="333" y="258">50 cm</text></g>
+<rect x="469" y="354" width="203" height="105" rx="16" fill="#00685e"/>
+<g fill="white" font-weight="bold" font-size="34"><text x="570" y="396">Panjang</text><text x="570" y="438">70 cm</text></g>
+</svg>

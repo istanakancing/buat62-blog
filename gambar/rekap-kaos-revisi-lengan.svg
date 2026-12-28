@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#321b47">
+<rect width="800" height="600" rx="28" fill="#faf8ff"/>
+<text x="400" y="53" font-weight="bold" font-size="37">Contoh revisi • 6 kaos ukuran L</text>
+<g transform="translate(0 0)"><text x="400" y="117" font-size="33" font-weight="bold">Sebelum</text>
+<g transform="translate(95 196)">
+
+<path d="M-12 -39 Q0 -25 12 -39 L28 -33 L47 -12 L32 0 L23 -10 V40 H-23 V-10 L-32 0 L-47 -12 L-28 -33 Z" fill="#713caf" stroke="#4b227f" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-12 -34 Q0 -19 12 -34 M-19 33 H19" stroke="#fff" stroke-width="2" fill="none"/></g>
+<g transform="translate(217 196)">
+
+<path d="M-12 -39 Q0 -25 12 -39 L28 -33 L47 -12 L32 0 L23 -10 V40 H-23 V-10 L-32 0 L-47 -12 L-28 -33 Z" fill="#713caf" stroke="#4b227f" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-12 -34 Q0 -19 12 -34 M-19 33 H19" stroke="#fff" stroke-width="2" fill="none"/></g>
+<g transform="translate(339 196)">
+
+<path d="M-12 -39 Q0 -25 12 -39 L28 -33 L47 -12 L32 0 L23 -10 V40 H-23 V-10 L-32 0 L-47 -12 L-28 -33 Z" fill="#713caf" stroke="#4b227f" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-12 -34 Q0 -19 12 -34 M-19 33 H19" stroke="#fff" stroke-width="2" fill="none"/></g>
+<g transform="translate(461 196)">
+<rect x="-55" y="-56" width="110" height="112" rx="16" fill="#ffedb8" stroke="#9a5200" stroke-width="3"/>
+<path d="M-12 -39 Q0 -25 12 -39 L28 -33 L47 -12 L32 0 L23 -10 V40 H-23 V-10 L-32 0 L-47 -12 L-28 -33 Z" fill="#713caf" stroke="#4b227f" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-12 -34 Q0 -19 12 -34 M-19 33 H19" stroke="#fff" stroke-width="2" fill="none"/></g>
+<g transform="translate(583 196)">
+
+<path d="M-12 -39 Q0 -25 12 -39 L28 -33 L47 28 L32 33 L23 0 V40 H-23 V0 L-32 33 L-47 28 L-28 -33 Z" fill="#00766b" stroke="#004d45" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-12 -34 Q0 -19 12 -34 M-19 33 H19" stroke="#fff" stroke-width="2" fill="none"/></g>
+<g transform="translate(705 196)">
+
+<path d="M-12 -39 Q0 -25 12 -39 L28 -33 L47 28 L32 33 L23 0 V40 H-23 V0 L-32 33 L-47 28 L-28 -33 Z" fill="#00766b" stroke="#004d45" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-12 -34 Q0 -19 12 -34 M-19 33 H19" stroke="#fff" stroke-width="2" fill="none"/></g>
+<text x="400" y="300" font-weight="bold" font-size="34"><tspan fill="#602493">4 pendek</tspan>   +   <tspan fill="#00685e">2 panjang</tspan>   =   6 potong</text></g>
+<g transform="translate(0 245)"><text x="400" y="117" font-size="33" font-weight="bold">Sesudah</text>
+<g transform="translate(95 196)">
+
+<path d="M-12 -39 Q0 -25 12 -39 L28 -33 L47 -12 L32 0 L23 -10 V40 H-23 V-10 L-32 0 L-47 -12 L-28 -33 Z" fill="#713caf" stroke="#4b227f" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-12 -34 Q0 -19 12 -34 M-19 33 H19" stroke="#fff" stroke-width="2" fill="none"/></g>
+<g transform="translate(217 196)">
+
+<path d="M-12 -39 Q0 -25 12 -39 L28 -33 L47 -12 L32 0 L23 -10 V40 H-23 V-10 L-32 0 L-47 -12 L-28 -33 Z" fill="#713caf" stroke="#4b227f" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-12 -34 Q0 -19 12 -34 M-19 33 H19" stroke="#fff" stroke-width="2" fill="none"/></g>
+<g transform="translate(339 196)">
+
+<path d="M-12 -39 Q0 -25 12 -39 L28 -33 L47 -12 L32 0 L23 -10 V40 H-23 V-10 L-32 0 L-47 -12 L-28 -33 Z" fill="#713caf" stroke="#4b227f" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-12 -34 Q0 -19 12 -34 M-19 33 H19" stroke="#fff" stroke-width="2" fill="none"/></g>
+<g transform="translate(461 196)">
+<rect x="-55" y="-56" width="110" height="112" rx="16" fill="#ffedb8" stroke="#9a5200" stroke-width="3"/>
+<path d="M-12 -39 Q0 -25 12 -39 L28 -33 L47 28 L32 33 L23 0 V40 H-23 V0 L-32 33 L-47 28 L-28 -33 Z" fill="#00766b" stroke="#004d45" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-12 -34 Q0 -19 12 -34 M-19 33 H19" stroke="#fff" stroke-width="2" fill="none"/></g>
+<g transform="translate(583 196)">
+
+<path d="M-12 -39 Q0 -25 12 -39 L28 -33 L47 28 L32 33 L23 0 V40 H-23 V0 L-32 33 L-47 28 L-28 -33 Z" fill="#00766b" stroke="#004d45" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-12 -34 Q0 -19 12 -34 M-19 33 H19" stroke="#fff" stroke-width="2" fill="none"/></g>
+<g transform="translate(705 196)">
+
+<path d="M-12 -39 Q0 -25 12 -39 L28 -33 L47 28 L32 33 L23 0 V40 H-23 V0 L-32 33 L-47 28 L-28 -33 Z" fill="#00766b" stroke="#004d45" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-12 -34 Q0 -19 12 -34 M-19 33 H19" stroke="#fff" stroke-width="2" fill="none"/></g>
+<text x="400" y="300" font-weight="bold" font-size="34"><tspan fill="#602493">3 pendek</tspan>   +   <tspan fill="#00685e">3 panjang</tspan>   =   6 potong</text></g>
+<path d="M60 328H740" stroke="#d1c3e6" stroke-width="3"/>
+</svg>
