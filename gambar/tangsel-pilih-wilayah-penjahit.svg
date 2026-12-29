@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Arial, Helvetica, sans-serif" fill="#341d48">
+<rect width="800" height="600" rx="30" fill="#faf8ff"/>
+<text x="400" y="65" font-size="39" font-weight="bold" text-anchor="middle">Kecamatan Anda di wilayah mana?</text>
+<g transform="translate(36 103)">
+<rect width="728" height="138" rx="22" fill="#ffffff" stroke="#cfc3dc" stroke-width="2"/>
+<circle cx="60" cy="69" r="25" fill="#fff" stroke="#a097b1" stroke-width="4"/>
+
+<text x="116" y="57" font-size="37" font-weight="bold">Kota Tangerang</text>
+<text x="116" y="105" font-size="34" fill="#534566">Ciledug, Pinang</text></g>
+<g transform="translate(36 261)">
+<rect width="728" height="138" rx="22" fill="#ede4ff" stroke="#7040b5" stroke-width="4"/>
+<circle cx="60" cy="69" r="25" fill="#6633a4" stroke="#6633a4" stroke-width="4"/>
+<path d="M47 68 L57 78 L75 58" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"/>
+<text x="116" y="57" font-size="37" font-weight="bold">Kota Tangerang Selatan</text>
+<text x="116" y="105" font-size="34" fill="#534566">Ciputat, Serpong Utara</text></g>
+<g transform="translate(36 419)">
+<rect width="728" height="138" rx="22" fill="#ffffff" stroke="#cfc3dc" stroke-width="2"/>
+<circle cx="60" cy="69" r="25" fill="#fff" stroke="#a097b1" stroke-width="4"/>
+
+<text x="116" y="57" font-size="37" font-weight="bold">Kabupaten Tangerang</text>
+<text x="116" y="105" font-size="34" fill="#534566">Kelapa Dua, Pagedangan</text></g>
+</svg>
