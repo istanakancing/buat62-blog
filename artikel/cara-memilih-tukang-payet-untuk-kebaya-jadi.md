@@ -3,6 +3,7 @@ judul: Cari tukang payet untuk kebaya yang sudah jadi? Cek sampelnya
 ringkasan: Cara memilih jasa payet kebaya dengan memeriksa jahitan tangan, mencoba motif pada sisa kain, dan membandingkan ongkos untuk kedua lengan.
 tanggal: 2026-12-30
 keahlian: bordir
+diubah: 2026-12-31
 ---
 
 Kebaya Anda sudah pas di badan, tetapi ujung lengannya terasa terlalu polos. Saat mencari tukang payet, tanyakan dulu apakah ia menerima **pemasangan payet dengan tangan pada kebaya yang sudah jadi**. Lalu minta contoh satu motif pada bahan yang serupa sebelum menyetujui pengerjaan kedua lengan.
